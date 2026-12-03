@@ -1,42 +1,123 @@
-@font-face{
-        src:url(fonts/OpenSans-VariableFont_wdth\,wght.ttf);
-        font-family: OpenSans;
+html{
+    font-family: Roboto, sans-serif;
+    background-color: lightblue;
+    padding: 5px;
+    margin: 0;
+}
+h1,h2,p{
+    text-align: center;
+}
+nav{
+    display: flex;
+    background-color: #05a357;
+}
+.nav-link{
+    padding: 20px;
+    text-decoration: none;
+    color: blue;
+    flex: 1;
+    text-align: center;
+    font-size: 25px;
+}
+.nav-link:hover{
+    transform: scale(1, 1.05);
+    background-color: #19e080;
+}
+.nav-link:active{
+    transform: scale(1, 1.05);
+    background-color: #19e080;
+}
+.footer-link{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.link{
+    text-align: center;
+    padding: 20px;
+    font-size: 2em;
+    text-decoration: none;
+    color: blue;
+    background-color: #05a357;
+    border-radius: 100px;
+}
+.link:hover{
+    transform: scale(1, 1.05);
+    background-color: #19e080;
+}
+.link:hover{
+    transform: scale(1, 1.05);
+    background-color: #19e080;
+}
+.link2{
+    text-align: center;
+    padding: 10px;
+    font-size: 2em;
+    text-decoration: none;
+    color: blue;
+    background-color: #05a357;
+    border-radius: 100px;
+}
+.poster{
+    width: 100%;
+    height: auto;
+}
+.anime{
+    width: 100%;
+    height: auto;
+}
+audio{
+    width: 100%;
+}
+.editz{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    justify-content: center;
+}
+.vid{
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+}
+
+.popularanime{
+    width: 100%;
+    height: 100%; 
+}
+.popularanime-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    gap: 10px;
+}
+
+@media screen and (min-width: 760px){
+    .anime{
+        width: 400px;
+        height: 400px;
     }
-header{
-    font-size:20px;
-    background-color:rgb(122, 35, 35) ;
-    color:green;
-}
-footer{
-    background-color:rgb(122, 35, 35) ;
-    font-size:20px;
-}
-main{
-    background-color: rgba(0, 0, 0, 0.651);
-    font-family: OpenSans, Arial, Helvetica, sans-serif;
-    font-size: 20px;
-    color:yellowgreen;
-    display: flow-root;
-    
-}
-h1{
-    font-size: 50px;
-}
-#hpimg{
-    float: right;
-}
-#ap1img{
-    margin-left: 10px;
-    margin-right: 100px;
-}
-.apimg{
-    float: left;
-    margin-right: 10px;
-    margin-bottom: 0px;
-}
-.ap2img{
-    margin: 10px;
-}
-.epvid{
-    margin: 10px;
+    .imgborder{
+        display: flex;
+        border: 2px solid;
+        padding: 10px;
+        border-radius: 20px;
+    }
+    .text{
+        align-self: flex-end;
+        width: 50%;
+        margin: auto;
+    }
+    .editz{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    justify-content: center;
+    }
+    .popularanime-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: center;
+    gap: 20px;
+    }
 }
