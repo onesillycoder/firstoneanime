@@ -22,10 +22,12 @@ nav{
 .nav-link:hover{
     transform: scale(1, 1.05);
     background-color: #19e080;
+    transition: 0.3s;
 }
 .nav-link:active{
     transform: scale(1, 1.05);
     background-color: #19e080;
+    transition: 0.3s;
 }
 .footer-link{
     display: flex;
@@ -44,10 +46,12 @@ nav{
 .link:hover{
     transform: scale(1, 1.05);
     background-color: #19e080;
+    transition: 0.3s;
 }
-.link:hover{
+.link:active{
     transform: scale(1, 1.05);
     background-color: #19e080;
+    transition: 0.3s;
 }
 .link2{
     text-align: center;
@@ -91,7 +95,30 @@ audio{
     justify-content: center;
     gap: 10px;
 }
-
+.dropdown{
+    display: inline-block;
+    position: relative;
+}
+.dropdown .content{
+    display: none;
+    position: absolute;
+    min-width: 160px;
+    background-color: hsl(180, 1%, 20%);
+    color: lightblue;
+    left: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+.dropdown:hover .content{
+    display: block;
+    transform: scale(1, 1.05);
+    transition: 0.3s;
+}
+.popularanime:hover{
+    transform: scale(1, 1.05);
+    transition: 0.3s;
+}
 @media screen and (min-width: 760px){
     .anime{
         width: 400px;
@@ -120,4 +147,20 @@ audio{
     justify-content: center;
     gap: 20px;
     }
+    .dropdown:nth-child(4n) .content{
+        left: auto;
+        right: 100%;
+    }
+}
+@media screen and (max-width: 760px){
+    .dropdown:active .content{
+    display: block;
+    transform: scale(1, 1.05);
+    transition: 0.3s;
+    }
+    .dropdown:nth-child(2n) .content{
+    left: auto;
+    right: 100%;
+    }
+
 }
