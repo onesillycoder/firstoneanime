@@ -93,7 +93,7 @@ audio{
     display: grid;
     grid-template-columns: 1fr 1fr;
     justify-content: center;
-    gap: 10px;
+    gap: 40px;
 }
 .dropdown{
     display: inline-block;
@@ -102,22 +102,25 @@ audio{
 .dropdown .content{
     display: none;
     position: absolute;
-    min-width: 160px;
     background-color: hsl(180, 1%, 20%);
     color: lightblue;
-    left: 100%;
-    top: 50%;
+    left: 25%;
+    padding: 20px;
     transform: translateY(-50%);
     z-index: 1;
 }
 .dropdown:hover .content{
     display: block;
-    transform: scale(1, 1.05);
+    transform: translateY(-50%);
     transition: 0.3s;
 }
 .popularanime:hover{
     transform: scale(1, 1.05);
     transition: 0.3s;
+}
+a{
+    text-decoration: none;
+    color: black;
 }
 @media screen and (min-width: 760px){
     .anime{
@@ -147,20 +150,20 @@ audio{
     justify-content: center;
     gap: 20px;
     }
-    .dropdown:nth-child(4n) .content{
-        left: auto;
-        right: 100%;
-    }
 }
 @media screen and (max-width: 760px){
-    .dropdown:active .content{
+    .dropdown .content{
     display: block;
-    transform: scale(1, 1.05);
-    transition: 0.3s;
+    position: absolute;
+    background-color: hsl(180, 1%, 20%);
+    color: lightblue;
+    text-align: center;
+    padding: 5px;
+    transform: translateY(-50%);
+    z-index: 1;
     }
-    .dropdown:nth-child(2n) .content{
-    left: auto;
-    right: 100%;
-    }
-
+    .nav-link{
+    padding: 15px;
+    font-size: 20px;
+}
 }
